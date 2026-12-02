@@ -1,6 +1,8 @@
 :root {
     --twitchMain: oklch(55.8% .288 302.321);
     --twitchHover: oklch(62.7% .265 303.9);
+	--streamFYellow: #eaa522;
+	--streamFPurple: #7b00fa;
 }
 
 body {
@@ -101,6 +103,9 @@ img {
     color: white;
     text-decoration: none;
     letter-spacing: 0.4px;
+	width: 100%;
+	height: 100%;
+	line-height: 50px;
 }
 
 form {
