@@ -12,6 +12,10 @@ a {
     font-family: system-ui;
 }
 
+img {
+    user-select: none;
+}
+
 .logo {
     width: 96px;
 }
