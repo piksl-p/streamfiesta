@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+
+        <title>Streamfiesta</title>
+    </head>
+
+    <body>
+        <div class="hero-section">
+            <video loading="eager" alt="Video of Streamfiesta gameplay" class="hero-video" src="streamfiesta.mp4" autoplay loop muted playsinline></video>
+            
+            <div class="hero-cta">
+                <a class="hero-cta-text">Fight for your favourite streamer</a>
+
+                <div class="buttonCont">
+                    <div class="twitchButton">
+                        <a class="twitch-button-text" href="https://streamfiesta.fun/" target="_blank">Sign in with Twitch</a>
+                    </div>
+                    <a class="link sub-twitch-button" title="How we manage your data" href="">Privacy Policy</a>
+                </div>
+
+                <a>Or enter a game code to play as a guest:</a>
+
+                <form loading="eager" id="#codeForm">
+                    <input type="number" min="0" max="9" maxlength="1" placeholder=" " oninput="this.nextElementSibling.focus()" autofocus id="n1">
+                    <input type="number" min="0" max="9" maxlength="1" placeholder=" " oninput="this.nextElementSibling.focus()" id="n2">
+                    <input type="number" min="0" max="9" maxlength="1" placeholder=" " oninput="this.nextElementSibling.focus()" id="n3">
+                    <input type="number" min="0" max="9" maxlength="1" placeholder=" " oninput="checkGameCode()" id="n4">
+                </form>
+                <img loading="eager" class="logo" alt="Streamfiesta logo" src="streamfiesta.png">
+            </div>
+
+            <span href="https://www.youtube.com/@DevlogKim" class="youtube-link">
+                <a>Watch the devlog on</a>
+                <img loading="lazy" src="youtube.png" alt="Image of Youtube logo" width="30px">
+            </span>
+        </div>
+        <footer>
+            <a>Copyright 2026</a>
+            <a class="link" target="_blank" href="https://www.youtube.com/@DevlogKim">Youtube</a>
+            <a class="link" target="_blank" href="https://discord.com/invite/F5RTn74pJw">Discord</a>
+        </footer>
+
+        <script src="gameCode.js"></script>
+    </body>
+</html>
