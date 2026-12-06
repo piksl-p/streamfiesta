@@ -128,6 +128,7 @@ form {
 		border: 2px solid lightgray;
 		border-radius: 8px;
 		outline: none;
+		-moz-appearance: textfield;
         &:focus-within {
             border: 2px solid gray;
         }
